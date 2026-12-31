@@ -1,5 +1,6 @@
-// Räumt den Service Worker des früheren Mockups in diesem Repo weg. Ohne diese Datei würde er auf derselben Adresse
-// weiter die alte Seite aus dem Offline-Speicher zeigen. Kann weg, sobald taksi einen eigenen Service Worker hat.
+// Räumt den Service Worker eines früheren Projekts weg, falls taksi unter dessen Adresse (0815fitness.vercel.app) läuft.
+// Ohne diese Datei würde er dort weiter die alte Seite aus dem Offline-Speicher zeigen. Kann weg, sobald taksi eine eigene
+// Adresse oder einen eigenen Service Worker hat.
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (ereignis) => {
   ereignis.waitUntil((async () => {

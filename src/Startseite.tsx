@@ -8,7 +8,7 @@ import { Zusage } from './bausteine/Zusage'
 import { useDrehauto } from './start/Drehauto'
 import { AUTOFARBEN, KLASSEN, MODELLE, modelleVon, type Autofarbe, type Klasse, type Wagen } from './shared/auto'
 
-const QUELLTEXT = 'https://github.com/Gnadi/0815fitness'
+const QUELLTEXT = 'https://github.com/Gnadi/0815taksi'
 const LACKE: [string, string][] = [['#1f3b57', 'Nachtblau'], ['#17493a', 'Tannengrün'], ['#6b1f2a', 'Weinrot'], ['#4a2a55', 'Aubergine'], ['#33383d', 'Graphit']]
 /** Beim Öffnen steht das Auto kurz im Dunkeln, dann geht das Dachschild an (1), und von dort breitet sich das Gelb aus (2). */
 function useAufgehen() {
